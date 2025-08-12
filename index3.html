@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>United Nations_alt - The Story</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+  body {
+    margin: 0; padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #f0f4f8;
+    color: #222;
+  }
+  header {
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80') no-repeat center/cover;
+    color: white;
+    padding: 3rem 2rem 5rem;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(0,0,0,0.7);
+  }
+  header h1 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 3rem;
+    letter-spacing: 3px;
+  }
+  header p {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+  }
+  nav {
+    background: #003b70;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0.75rem 0;
+  }
+  nav a {
+    color: #bcdffb;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  nav a:hover {
+    color: #ffd400;
+  }
+  main {
+    max-width: 900px;
+    margin: 2rem auto 4rem;
+    padding: 0 1rem;
+  }
+  section {
+    margin-bottom: 3rem;
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 3px 8px rgb(0 0 0 / 0.1);
+  }
+  h2 {
+    border-bottom: 3px solid #007a3d;
+    padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+    color: #005293;
+  }
+  .speech {
+    background: #eef7ff;
+    border-left: 5px solid #007a3d;
+    margin: 1rem 0;
+    padding: 0.7rem 1rem;
+    font-style: italic;
+  }
+  .map {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+    gap: 15px;
+  }
+  .flag {
+    width: 100px;
+    height: 62px;
+    border-radius: 5px;
+    box-shadow: 0 0 7px #999;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  .flag:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #007a3d;
+  }
+  .newsfeed {
+    background: #222;
+    color: #a5d6a7;
+    font-family: monospace;
+    padding: 1rem;
+    border-radius: 8px;
+    max-height: 200px;
+    overflow-y: auto;
+    line-height: 1.4;
+  }
+  footer {
+    text-align: center;
+    padding: 1rem 0;
+    color: #555;
+    font-size: 0.9rem;
+    border-top: 1px solid #ccc;
+    margin-top: 3rem;
+  }
+  @media (max-width: 600px) {
+    nav {
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .map {
+      justify-content: center;
+      gap: 10px;
+    }
+    .flag {
+      width: 80px;
+      height: 50px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>United Nations_alt</h1>
+  <p>The Story of an Alt Taking a Seat at the UN</p>
+</header>
+
+<nav>
+  <a href="#intro">Intro</a>
+  <a href="#speeches">Speeches</a>
+  <a href="#map">Map</a>
+  <a href="#news">CNN Newsfeed</a>
+</nav>
+
+<main>
+  <section id="intro">
+    <h2>Introduction</h2>
+    <p>
+      Welcome to the unofficial site of <strong>United Nations_alt</strong>, the alt account that caught the real UN's attention.  
+      From the Nordic flags waving proudly to Brazil's vibrant presence, this is the story where memes, diplomacy, and digital rebellion collide.
+    </p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/UN_emblem_blue.svg/1200px-UN_emblem_blue.svg.png" 
+         alt="UN Emblem" style="display:block; max-width:150px; margin: 1rem auto;">
+  </section>
+
+  <section id="speeches">
+    <h2>Speeches</h2>
+    <div class="speech">
+      <strong>Real President (Nordic Coalition):</strong> <br />
+      "In unity, we find strength. The alliance of Nordic countries stands firm in our commitment to peace and cooperation. We acknowledge this new voice at the table, the alt that challenges the norm."
+    </div>
+    <div class="speech">
+      <strong>Your Alt Account:</strong> <br />
+      "If the UN processes me for my alt? Then I'll take a chair in the UN. Representing the unheard, the digital youth, the meme culture blending nations with laughter and truth."
+    </div>
+    <div class="speech">
+      <strong>President of Brazil:</strong> <br />
+      "From the Amazon to the cities, Brazil stands ready to embrace new ideas and voices. The digital realm is the new frontier for diplomacy, and we welcome this bold alt."
+    </div>
+  </section>
+
+  <section id="map">
+    <h2>Nordic Countries + Brazil</h2>
+    <p>Here are the flags representing the coalition that made this story legendary:</p>
+    <div class="map">
+      <img class="flag" src="https://flagcdn.com/w320/se.png" alt="Sweden Flag" title="Sweden" />
+      <img class="flag" src="https://flagcdn.com/w320/no.png" alt="Norway Flag" title="Norway" />
+      <img class="flag" src="https://flagcdn.com/w320/dk.png" alt="Denmark Flag" title="Denmark" />
+      <img class="flag" src="https://flagcdn.com/w320/fi.png" alt="Finland Flag" title="Finland" />
+      <img class="flag" src="https://flagcdn.com/w320/is.png" alt="Iceland Flag" title="Iceland" />
+      <img class="flag" src="https://flagcdn.com/w320/br.png" alt="Brazil Flag" title="Brazil" />
+    </div>
+  </section>
+
+  <section id="news">
+    <h2>CNN Newsfeed (Text Only)</h2>
+    <div class="newsfeed" aria-label="News feed updates">
+      <p>📰 [12:00] <strong>Sarah Mitchell:</strong> United Nations closely monitors new alt account sparking international debate.</p>
+      <p>🕒 [12:15] <strong>Lars Johansen:</strong> Nordic nations express cautious optimism towards digital diplomacy innovations.</p>
+      <p>🗣️ [12:45] <strong>Ana Souza:</strong> Brazil endorses emerging voices within the UN’s evolving framework.</p>
+      <p>📢 [13:00] <strong>Mike Reynolds:</strong> Memes and political satire spark global conversations on inclusivity and representation.</p>
+      <p>⚖️ [13:30] <strong>Emma Lindstrom:</strong> UN deliberates formal engagement with United Nations_alt representatives.</p>
+      <p>🔥 [14:00] <strong>Jason Carter:</strong> Alt account gains rapid followers as community rallies behind digital activism.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 United Nations_alt — This is a fan-made tribute story.
+</footer>
+
+</body>
+</html>
